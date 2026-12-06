@@ -1,7 +1,7 @@
 ![](https://komarev.com/ghpvc/?username=rotaway&color=e56657&label=˚⟡˖ )
 <p align="center">
 <img width="689" height="299" alt="image" src="https://github.com/user-attachments/assets/8dd9374b-bb48-4977-9502-1f51b31f495b" />
-<img src="https://picasion.com/gl/93/mCgG.gif" alt="Your image is loading..."/><img width="434" height="30" alt="image" src="https://github.com/user-attachments/assets/e4fb465b-d7a1-4cbd-b0a9-6d5f8f6f101d" />
+<img width="434" height="30" alt="image" src="https://github.com/user-attachments/assets/e4fb465b-d7a1-4cbd-b0a9-6d5f8f6f101d" />
 
 <p align="center">
 
