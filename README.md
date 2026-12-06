@@ -1,6 +1,7 @@
 ![](https://komarev.com/ghpvc/?username=rotaway&color=e56657&label=˚⟡˖ )
 <p align="center">
-<img width="689" height="299" alt="image" src="https://github.com/user-attachments/assets/8dd9374b-bb48-4977-9502-1f51b31f495b" />
+<img width="689" height="299" alt="image" src="https://github.com/user-attachments/assets/55f8678f-7b28-4d50-802c-4a14d638225e" />
+
 <img width="434" height="30" alt="image" src="https://github.com/user-attachments/assets/e4fb465b-d7a1-4cbd-b0a9-6d5f8f6f101d" />
 
 <p align="center">
