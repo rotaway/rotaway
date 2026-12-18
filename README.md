@@ -1,4 +1,4 @@
-![](https://komarev.com/ghpvc/?username=rotaway&color=e56657&label=˚⟡˖ )
+![](https://komarev.com/ghpvc/?username=rotaway&color=e56657&label=˚⟡˖ ) oughh.. wip ok
 <p align="center">
   
 https://github.com/user-attachments/assets/01f1e5fd-9928-4d48-957b-bf286f6d6b4e
